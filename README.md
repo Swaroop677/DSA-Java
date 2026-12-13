@@ -68,8 +68,6 @@ I'm also trying to get better at recognizing patterns instead of memorizing indi
 
 ## 💻 Language & Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,idea,git,github,vscode](https://skillicons.dev/icons?i=java,idea,git,github,vscode)" /> \</p>
-
 - **Language:** Java
 - **IDE:** IntelliJ IDEA
 - **Version Control:** Git & GitHub
