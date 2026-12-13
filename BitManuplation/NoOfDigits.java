@@ -1,3 +1,5 @@
+package BitManuplation;
+
 public class NoOfDigits {
     public static void main(String[] args) {
         int n = 34567;
